@@ -1,6 +1,6 @@
 ### Hi there, I'm Christopher Feitosa
 
-- 🌱 Software Architect Jr
+- 🌱 BackEnd Developer Pl
 - 🔭 I'm working as a BackEnd Developer using C#
 - 😄 Pronouns: He/Him
 
